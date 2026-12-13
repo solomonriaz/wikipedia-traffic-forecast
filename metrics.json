@@ -1,0 +1,49 @@
+{
+  "setup": {
+    "articles": 57,
+    "horizon_days": 28,
+    "origins": [
+      "2025-12-01",
+      "2026-01-01",
+      "2026-02-01",
+      "2026-03-01",
+      "2026-04-01",
+      "2026-05-01",
+      "2026-06-01",
+      "2026-07-01",
+      "2026-08-01",
+      "2026-09-01",
+      "2026-10-01",
+      "2026-11-01"
+    ],
+    "forecasts_scored": 684
+  },
+  "methods": {
+    "naive_last_value": {
+      "smape_mean": 22.67,
+      "mase_mean": 1.574,
+      "mase_median": 0.752
+    },
+    "seasonal_naive_weekly": {
+      "smape_mean": 21.04,
+      "mase_mean": 1.281,
+      "mase_median": 0.67
+    },
+    "median_last_4_weeks_by_weekday": {
+      "smape_mean": 21.53,
+      "mase_mean": 1.059,
+      "mase_median": 0.629
+    },
+    "last_year_same_days": {
+      "smape_mean": 19.84,
+      "mase_mean": 1.137,
+      "mase_median": 0.733
+    },
+    "gradient_boosting": {
+      "smape_mean": 17.84,
+      "mase_mean": 0.975,
+      "mase_median": 0.702
+    }
+  },
+  "model_beats_every_baseline_share": 0.208
+}
