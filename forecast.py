@@ -54,8 +54,8 @@ def features(log_views: pd.Series, dates: pd.DatetimeIndex) -> pd.DataFrame:
     for w in (7, 28, 91):
         df[f"mean_{w}"] = shifted.rolling(w).mean().reindex(dates).to_numpy()
     df["std_28"] = shifted.rolling(28).std().reindex(dates).to_numpy()
-    df["dow"] = dates.dayofweek
-    df["doy"] = dates.dayofyear
+    df["dow"] = dates.day_of_week
+    df["doy"] = dates.day_of_year
     df["month"] = dates.month
     return df
 
