@@ -1,5 +1,7 @@
 # wikipedia-traffic-forecast
 
+[![tests](https://github.com/solomonriaz/wikipedia-traffic-forecast/actions/workflows/tests.yml/badge.svg)](https://github.com/solomonriaz/wikipedia-traffic-forecast/actions/workflows/tests.yml)
+
 Forecasting the next 28 days of daily page views for English Wikipedia
 articles, with a gradient-boosted model compared against four baselines.
 The model wins on average, mostly by avoiding big misses. On a typical
@@ -56,6 +58,7 @@ set.
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
+pip install pytest && pytest -q   # unit tests, no data needed
 python scripts/download.py   # 60 API calls, about a minute
 python forecast.py           # writes metrics.json
 ```
