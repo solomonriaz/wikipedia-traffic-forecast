@@ -7,6 +7,11 @@ articles, with a gradient-boosted model compared against four baselines.
 The model wins on average, mostly by avoiding big misses. On a typical
 article, a baseline you can write in one line does better.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/results-dark.svg">
+  <img src="assets/results-light.svg" alt="The model has the lowest average error. repeat the last value 22.7; median of the last 4 weeks 21.5; repeat last week 21.0; same days last year 19.8; gradient boosting 17.8">
+</picture>
+
 ## Setup
 
 - **Data:** daily human page views (bots excluded) for 60 English
